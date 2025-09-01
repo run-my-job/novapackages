@@ -1,14 +1,10 @@
 name: Audit
 
-on:
-  pull_request:
-  push:
-    branches:
-      - main
+on: push
 jobs:
   audit:
     name: Audit Composer
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout
